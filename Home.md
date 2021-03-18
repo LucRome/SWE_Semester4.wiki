@@ -3,7 +3,7 @@
 ## Used Technologies:
 - **Backend:**
     - Python
-        - [Version: 3.9.2}(https://www.python.org/downloads/release/python-392/)
+        - [Version: 3.9.2](https://www.python.org/downloads/release/python-392/)
     - Django
         - [Version: 3.1.7](https://www.djangoproject.com/download/)
     - Database:
