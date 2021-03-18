@@ -2,13 +2,18 @@
 
 ## Used Technologies:
 - **Backend:**
-    - Python with Django
-        - Version: ??
+    - Python
+        - [Version: 3.9.2}(https://www.python.org/downloads/release/python-392/)
+    - Django
+        - [Version: 3.1.7](https://www.djangoproject.com/download/)
     - Database:
         - xy
 
 - **Frontend:**
-    - Bootstrap 4 Framework
+    - [Bootstrap 4 Framework](https://getbootstrap.com/docs/4.0/getting-started/introduction/)
+    - References:
+        - [W3Schools](https://www.w3schools.com/bootstrap4/default.asp)
+        - [Cheat Sheet](https://hackerthemes.com/bootstrap-cheatsheet/)
 
 
 ## Tools:
