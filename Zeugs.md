@@ -1,1 +1,0 @@
-- Coding Richtlinien : pep8
