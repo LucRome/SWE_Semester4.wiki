@@ -3,6 +3,7 @@
 ## Used Technologies:
 - **Backend:**
     - Python with Django
+        - Version: ??
     - Database:
         - xy
 
