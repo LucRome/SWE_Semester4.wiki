@@ -1,4 +1,4 @@
-Daily Scrum: //
+Daily Scrum: <br>
 Monday 9.30
 Wednesday 15.00
 
