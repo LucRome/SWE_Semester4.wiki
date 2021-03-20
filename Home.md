@@ -7,7 +7,8 @@
     - Django
         - [Version: 3.1.7](https://www.djangoproject.com/download/)
     - Database:
-        - xy
+        - for development sqlite
+        - can be changed in any time in the future
 
 - **Frontend:**
     - [Bootstrap 4 Framework](https://getbootstrap.com/docs/4.0/getting-started/introduction/)
@@ -15,6 +16,8 @@
         - [W3Schools](https://www.w3schools.com/bootstrap4/default.asp)
         - [Cheat Sheet](https://hackerthemes.com/bootstrap-cheatsheet/)
 
+- **Documentation**
+    - latex
 
 ## Tools:
 - **VSCode**
