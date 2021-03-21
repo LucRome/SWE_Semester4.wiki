@@ -1,0 +1,26 @@
+# Pages
+
+### allgemein
+
+- Landing Page / Übersichtsseite
+    - Unterschiede ob angemeldet oder nicht angemeldet
+- Anmeldemaske
+- optional: Settings etc.
+
+### Studierende
+
+- Upload Page
+- Übersicht über abgegebene Klausuren (und deren Bewertung)
+
+### Dozenten
+
+- Übersicht über Kurse
+- Übersicht Über Studierende
+- Übersicht über Klausuren (eines Kurses)
+- Übersicht über Abgaben einer Klausur
+
+### Administrator / Sekretariat
+
+- Übersicht über Kurse
+- Übersicht über Studierende
+- Übersicht über Dozenten
