@@ -24,3 +24,13 @@
 - Übersicht über Kurse
 - Übersicht über Studierende
 - Übersicht über Dozenten
+
+### Seite zum Bearbeiten
+
+ - Unterschied ob Admin/Prof
+ - Bereiche bearbeiten (falls möglich)
+ - Sekreteriat:
+     - Profs hinzufügen/zuweisen
+     - Studierende hinzufügen/gruppieren
+ - Dozenten:
+     - Studierende gruppieren
