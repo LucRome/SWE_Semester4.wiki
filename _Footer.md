@@ -1,0 +1,1 @@
+![ERM-Modell](https://dhbw-ical.famhahn.xyz/erm.png)
