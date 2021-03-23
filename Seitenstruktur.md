@@ -3,7 +3,7 @@
 ### allgemein
 
 - Landing Page / Übersichtsseite
-    - Unterschiede ob angemeldet oder nicht angemeldet
+- Unterschiede ob angemeldet oder nicht angemeldet
 - Anmeldemaske
 - optional: Settings etc.
 
@@ -11,20 +11,26 @@
 - Kursübersicht
     * Simple Auflistung von den jeweilig zugeteilten Kursen 
     * In Reitern zum aufklappen
-- Übersicht über abgegebene Klausuren (und deren Bewertung)
+    * Upload über Button in aufgeklappten Reiter
+    * Übersicht über abgegebene Klausuren (eventuell über zweiten Tab)
 
 ### Dozenten
+- Kursübersicht
+    * Simple Auflistung von den jeweilig zugeteilten Kursen
+    * In dem jeweiligen Kurs Auflistung der Tasks 
+    * Button um Kurs zu bearbeiten (hinzufügen/entfernen etc.)
+- Taskseite
+    * Auflistung der Studenten des Kurses und deren Abgaben
+    * Upload Button für die Korrektur und Feld für die Benotung
+    * Info über (z.B. Anzahl der bereits erfolgten Abgaben)
 
-- Übersicht über Kurse
-- Übersicht Über Studierende
-- Übersicht über Klausuren (eines Kurses)
-- Übersicht über Abgaben einer Klausur
-
-### Administrator / Sekretariat
-
-- Übersicht über Kurse
-- Übersicht über Studierende
-- Übersicht über Dozenten
+### Administrator /Sekretariat
+- Kursübsicht
+    * Auflistung aller Kurse (mit Hilfe von Filterfunktionen) 
+    * Mit schnell Bearbeitungs Funktionen
+- Userverwaltung
+    * Auflistung aller Benutzer (Student/ Dozent)
+    * Möglichkeit zum löschen und einbinden von Student oder Dozenten(eventuell über extra Seite)
 
 ### Seite zum Bearbeiten
 
