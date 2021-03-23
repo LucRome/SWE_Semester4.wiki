@@ -8,8 +8,9 @@
 - optional: Settings etc.
 
 ### Studierende
-
-- Upload Page
+- Kursübersicht
+    * Simple Auflistung von den jeweilig zugeteilten Kursen 
+    * In Reitern zum aufklappen
 - Übersicht über abgegebene Klausuren (und deren Bewertung)
 
 ### Dozenten
