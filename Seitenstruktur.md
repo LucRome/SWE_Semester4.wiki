@@ -7,14 +7,14 @@
 - Anmeldemaske
 - optional: Settings etc.
 
-### Studierende
+### Studierende Jan
 - Kursübersicht
     * Simple Auflistung von den jeweilig zugeteilten Kursen 
     * In Reitern zum aufklappen
     * Upload über Button in aufgeklappten Reiter
     * Übersicht über abgegebene Klausuren (eventuell über zweiten Tab)
 
-### Dozenten
+### Dozenten Noah
 - Kursübersicht
     * Simple Auflistung von den jeweilig zugeteilten Kursen
     * In dem jeweiligen Kurs Auflistung der Tasks 
@@ -24,7 +24,7 @@
     * Upload Button für die Korrektur und Feld für die Benotung
     * Info über (z.B. Anzahl der bereits erfolgten Abgaben)
 
-### Administrator /Sekretariat
+### Administrator /Sekretariat Luca
 - Kursübsicht
     * Auflistung aller Kurse (mit Hilfe von Filterfunktionen) 
     * Mit schnell Bearbeitungs Funktionen
