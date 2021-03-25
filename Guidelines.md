@@ -10,3 +10,7 @@
 * commit: 
     - summary: changed feature (if only one file changed: name of file)
     - description: describing function of changed classes etc.
+
+# Frontend:
+* [Google (Html + CSS)](https://google.github.io/styleguide/htmlcssguide.html)
+* [W3Schools](https://www.w3schools.com/html/html5_syntax.asp)
