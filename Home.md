@@ -15,7 +15,9 @@
     - References:
         - [W3Schools](https://www.w3schools.com/bootstrap4/default.asp)
         - [Cheat Sheet](https://hackerthemes.com/bootstrap-cheatsheet/)
-
+    - Test framework:
+        - Jest (https://jestjs.io/)
+      
 - **Documentation**
     - latex
 
