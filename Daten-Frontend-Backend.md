@@ -56,7 +56,8 @@
 
 * **An Frontend**
 
-    * 
+    * Kurse (in Seiten also werdern immer nur z.B. 5 Kurse abgefragt, damit nicht alle Kurse geladen werden müssen)
+
 
 ### Dozent(Taskübersicht)
 
