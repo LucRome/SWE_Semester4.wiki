@@ -23,6 +23,7 @@
     * Bereits abgegebene Datei
     * Kurse (in Seiten also werdern immer nur z.B. 5 Kurse abgefragt, damit nicht alle Kurse geladen werden müssen) 
     * Abgabe Frist für Klausuren/Aufgaben der angezeigten Kurse
+    * Profilbild/name
 
 ### Student(Klausurübersicht)
 
@@ -36,7 +37,7 @@
     * Klausuren (in Seiten also werdern immer nur z.B. 5 Klausuren abgefragt, damit nicht alle Klausuren geladen werden müssen) 
     **abklären ob zwischen Klausuren und aufgaben unterschieden wird** 
     * Abgabe Frist
-
+    * Profilbild/name
 
 ### Student(Profilbearbeitung)
 
@@ -46,7 +47,8 @@
 
 * **An Frontend**
 
-    * 
+    * Aktuelles Profilbild
+    * Profilname
 
 ### Dozent(Kursübersicht)
 
@@ -57,17 +59,66 @@
 * **An Frontend**
 
     * Kurse (in Seiten also werdern immer nur z.B. 5 Kurse abgefragt, damit nicht alle Kurse geladen werden müssen)
+    * Filter Werte (Kurs Gruppen (19IN) oder Fach (S&SI oder Statistik))
+    * Klausuren/Aufgaben der angezeigten Kurse 
+    * Info über Zustand der Aufgaben/Kurs (Vollständig kontrolliert, Abgaben noch austehend)
+    * Profilbild/name
+
+### Dozent(Kurs erstellen)
+
+* **An Backend**
+
+    * Kurs Gruppe(19IN,bei Wahlfach leer)
+    * Fachname
+    * Kurs mitglieder
+
+* **An Frontend**
+
+    * Profilbild/name
+
+### Dozent(Taskübersicht)
+
+* **An Backend**
+
+    * Korrektur Datei
+    * Note
+
+* **An Frontend**
+    
+    * Aufgabestellung
+    * Studenten im Kurs
+    * Abgaben der Mitglieder
+    * Info über Task(Abgabe Frist(Studenten, Korrektur), bereits Abgegebene Korrektur/Arbeiten
+    * Profilbild/name
 
 
 ### Dozent(Taskübersicht)
 
 * **An Backend**
 
-    * Neus Profilbild
+    * Korrektur Datei
+    * Note
 
 * **An Frontend**
 
-    * 
+    * Studenten im Kurs
+    * Abgaben der Mitglieder
+    * Info über Task(Abgabe Frist(Studenten, Korrektur), bereits Abgegebene Korrektur/Arbeiten
+
+
+### Dozent(Taskerstellung)
+
+* **An Backend**
+
+    * Aufgabenstellung
+    * Abgabe Limit
+    * Name der Task
+    * Kurs Name
+
+* **An Frontend**
+
+    *
+
 ### Dozent(Profilbearbeitung)
 
 * **An Backend**
@@ -78,4 +129,5 @@
 
     * 
 
+### Admin/Sekretariat(
 
