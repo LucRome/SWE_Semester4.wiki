@@ -18,11 +18,12 @@
 
 * **An Frontend**
 
-    * eventuell Info ob Abgaben noch austehen oder nicht
+    * eventuell Info ob Abgaben noch ausstehen oder nicht
     * eventuell Aufgabenstellung
     * Bereits abgegebene Datei
-    * Kurse (in Seiten also werdern immer nur z.B. 5 Kurse abgefragt, damit nicht alle Kurse geladen werden müssen) 
+    * Kurse (In mehreren Seiten. Es sollen immer nur z.B. 5 Kurse abgefragt, damit nicht alle Kurse geladen werden müssen) 
     * Abgabe Frist für Klausuren/Aufgaben der angezeigten Kurse
+    * Bewertung für eine zu bewertende Aufgabe
     * Profilbild/name
 
 ### Klausurübersicht
@@ -34,8 +35,8 @@
 * **An Frontend**
     * eventuell Aufgabenstellung
     * Bereits abgegebene Datei
-    * Klausuren (in Seiten also werdern immer nur z.B. 5 Klausuren abgefragt, damit nicht alle Klausuren geladen werden müssen) 
-    **abklären ob zwischen Klausuren und aufgaben unterschieden wird** 
+    * Klausuren (In mehreren Seiten sollen die einzelnen Semester dargestellt werden. Jede Seite beinhaltet die Kurse, welche in diesem Semester stattfinden. Werden mehrere Kurse zusammengerechnet, sollen diese in einer Gruppierung angezeigt werden mit der zusammengerechneten Note. Die einzelnen Aufgaben/Klausuren befinden sich in einer Dropdown Liste unter den Kursen. - Vergleichsweiße wie Dualis) 
+    **Alle Aufgaben, welche in die Benotung eines Kurses mit einfließen werden hier hinzugezählt** 
     * Abgabe Frist
     * Profilbild/name
 
