@@ -9,6 +9,9 @@
     - Database:
         - for development sqlite
         - can be changed in any time in the future
+    - Testframework:
+        - unitTest
+
 
 - **Frontend:**
     - [Bootstrap 4 Framework](https://getbootstrap.com/docs/4.0/getting-started/introduction/)
