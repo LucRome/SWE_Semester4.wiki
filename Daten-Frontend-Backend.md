@@ -54,7 +54,7 @@
 
 * **An Backend**
 
-    *
+    * Matrikelnummer von neuem Student und (Name oder ID des Kurs)
 
 * **An Frontend**
 
@@ -91,21 +91,6 @@
     * Info über Task(Abgabe Frist(Studenten, Korrektur), bereits Abgegebene Korrektur/Arbeiten
     * Profilbild/name
 
-
-### Dozent(Taskübersicht)
-
-* **An Backend**
-
-    * Korrektur Datei
-    * Note
-
-* **An Frontend**
-
-    * Studenten im Kurs
-    * Abgaben der Mitglieder
-    * Info über Task(Abgabe Frist(Studenten, Korrektur), bereits Abgegebene Korrektur/Arbeiten
-
-
 ### Dozent(Taskerstellung)
 
 * **An Backend**
@@ -123,36 +108,34 @@
 
 * **An Backend**
 
-    * Neus Profilbild
+    * Neues Profilbild
 
 * **An Frontend**
 
     * 
 
-### Admin/Sekretariat(
+### Admin/Sekretariat(Kursübersicht)
 
 * **An Backend**
 
-    * Neus Profilbild
+    * Matrikelnummer von neuem Student und (Name oder ID des Kurs)
+    * Kursgruppe(19IN,DozentenName,Studentenname) (für Filter)
 
 * **An Frontend**
 
-    * 
-### Admin/Sekretariat(
+    * Name/Matrikelnummer der Miglieder
+    * Name Dozent
+    * Kurse (in Seiten also werdern immer nur z.B. 5 Kurse abgefragt, damit nicht alle Kurse geladen werden müssen)
+
+### Admin/Sekretariat(Userverwaltung)
 
 * **An Backend**
 
-    * Neus Profilbild
-
+    * Kursgruppe(19IN), Name Dozenten, name Studenten (für Filter)
+    *
 * **An Frontend**
 
-    * 
-### Admin/Sekretariat(
-
-* **An Backend**
-
-    * Neus Profilbild
-
-* **An Frontend**
-
-    * 
+    * Liste aller Studenten
+    * Liste aller Kurse
+    * Liste aller Studenten Gruppen
+    * Liste aller Dozenten
