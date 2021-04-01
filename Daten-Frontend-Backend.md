@@ -10,8 +10,8 @@
 * **An Frontend**
     * Korrektheit
 
-### Student(Kursübersicht)
-
+## Student (Jan)
+### Kursübersicht
 * **An Backend**
 
     * Datei
@@ -25,7 +25,7 @@
     * Abgabe Frist für Klausuren/Aufgaben der angezeigten Kurse
     * Profilbild/name
 
-### Student(Klausurübersicht)
+### Klausurübersicht
 
 * **An Backend**
 
@@ -39,7 +39,7 @@
     * Abgabe Frist
     * Profilbild/name
 
-### Student(Profilbearbeitung)
+### Profilbearbeitung
 
 * **An Backend**
 
@@ -50,7 +50,9 @@
     * Aktuelles Profilbild
     * Profilname
 
-### Dozent(Kursübersicht)
+
+## Dozent (Noah)
+### Kursübersicht
 
 * **An Backend**
 
@@ -64,7 +66,7 @@
     * Info über Zustand der Aufgaben/Kurs (Vollständig kontrolliert, Abgaben noch austehend)
     * Profilbild/name
 
-### Dozent(Kurs erstellen)
+### Kurs erstellen
 
 * **An Backend**
 
@@ -76,7 +78,7 @@
 
     * Profilbild/name
 
-### Dozent(Taskübersicht)
+### Taskübersicht
 
 * **An Backend**
 
@@ -91,7 +93,7 @@
     * Info über Task(Abgabe Frist(Studenten, Korrektur), bereits Abgegebene Korrektur/Arbeiten
     * Profilbild/name
 
-### Dozent(Taskerstellung)
+### Taskerstellung (Pop-Up Fenster)
 
 * **An Backend**
 
@@ -104,7 +106,7 @@
 
     *
 
-### Dozent(Profilbearbeitung)
+### Profilbearbeitung
 
 * **An Backend**
 
@@ -114,7 +116,8 @@
 
     * 
 
-### Admin/Sekretariat(Kursübersicht)
+## Admin
+### Kursübersicht (Katrin)
 
 * **An Backend**
 
@@ -127,7 +130,7 @@
     * Name Dozent
     * Kurse (in Seiten also werdern immer nur z.B. 5 Kurse abgefragt, damit nicht alle Kurse geladen werden müssen)
 
-### Admin/Sekretariat(Userverwaltung)
+### Userverwaltung (Katrin)
 
 * **An Backend**
 
@@ -139,3 +142,9 @@
     * Liste aller Kurse
     * Liste aller Studenten Gruppen
     * Liste aller Dozenten
+
+### Kurs bearbeiten (Katrin)
+
+### Kurs anlegen (Luca)
+### Gruppe anlegen (Luca)
+### Kursgruppe andlegen (Luca)
