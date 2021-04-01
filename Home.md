@@ -10,7 +10,7 @@
         - for development sqlite
         - can be changed in any time in the future
     - Testframework:
-        - unitTest
+        - [unittest](https://docs.python.org/3/library/unittest.html)
 
 
 - **Frontend:**
