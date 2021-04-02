@@ -147,5 +147,41 @@
 ### Kurs bearbeiten (Katrin)
 
 ### Kurs anlegen (Luca)
+* **An Backend:**
+    * Angelegter Kurs (Http-Post)
+        * Name
+        * Tags/Einordnung
+        * Professor(en)
+        * Studenten
+        * (Authentifizierung?)
+    * -> Antwort: Success/Fehlermeldung
+
+* **An Frontend:**
+    * Liste der Studenten und Studenten-Gruppen (evtl. gefiltert)
+    * Liste aller Professoren (evtl. gefiltert)
+    * bereits existierende Tags/Einsortierungen (schnellere Auswahl)
+
 ### Gruppe anlegen (Luca)
-### Kursgruppe andlegen (Luca)
+* **An Backend:**
+    * Angelegte Gruppe (Http-Post)
+        * Name
+        * Tags/Einordnungen
+        * Studenten
+    * -> Antwort: Success/Fehlermeldung
+
+* **An Frontend:**
+    * Liste aller Studenten (und Studentengruppen) (evtl. gefiltert)
+    * bereits existierende Tags/Einordnungen
+
+
+### Kursgruppe anlegen (Luca)
+* **An Backend:**
+    * Angelegte Kursgruppe (Http-Post)
+        * Name
+        * Tags/Einordnung
+        * Kurse
+    * Antwort: Success/Fehlermeldung
+
+* **An Frontend:**
+    * Kurse (nur die ohne Gruppe? + evtl. gefiltert)
+    * bereits existierende Tags/Einordnungen
