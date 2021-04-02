@@ -28,8 +28,27 @@
 - **VSCode**
 - **Plugins:**
     - Frontend:
-        - html
+        - html/CSS:
+            - [IntelliSense for CSS Classes](https://marketplace.visualstudio.com/items?itemName=Zignd.html-css-class-completion)
+                - ID: zignd.html-css-class-completion
+        - bootstrap:
+            - [Bootstrap 4, Font awesome,...](https://marketplace.visualstudio.com/items?itemName=thekalinga.bootstrap4-vscode)
+                - ID: thekalinga.bootstrap4-vscode
+                - Only adds snippets, not that useful
+        - django-html:
+            - [Django](https://marketplace.visualstudio.com/items?itemName=batisteo.vscode-django) 
+                - ID: batisteo.vscode-django
+                - adds django-html as new filetype (Highlights html and Django stuff)
+                - To use emmet-snippets for html tags (usefull):
+                    - Settings -> Emmet -> Include Languages -> Btn: "Add Item"
+                    - Item: django-html; Value: html
     - Backend:
         - django
             - [pygraphviz](https://medium.com/@yathomasi1/1-using-django-extensions-to-visualize-the-database-diagram-in-django-application-c5fa7e710e16), for db visualization
     - Database:
+    - Git/GitHub:
+        - [git-graph](https://marketplace.visualstudio.com/items?itemName=mhutchie.git-graph)
+            - ID: mhutchie.git-graph
+            - Adds a nice visualisation of git-history of all branches
+        - [GitHub](https://marketplace.visualstudio.com/items?itemName=KnisterPeter.vscode-github)
+            - ID: knisterpeter.vscode-github
