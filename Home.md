@@ -46,6 +46,8 @@
         - django
             - [pygraphviz](https://medium.com/@yathomasi1/1-using-django-extensions-to-visualize-the-database-diagram-in-django-application-c5fa7e710e16), for db visualization
     - Database:
+        - [SQLite](https://marketplace.visualstudio.com/items?itemName=alexcvzz.vscode-sqlite)
+            - ID: alexcvzz.vscode-sqlite
     - Git/GitHub:
         - [git-graph](https://marketplace.visualstudio.com/items?itemName=mhutchie.git-graph)
             - ID: mhutchie.git-graph
