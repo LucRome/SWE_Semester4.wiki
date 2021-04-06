@@ -1,5 +1,7 @@
 * **see:**
     * [django tutorial pt. 3](https://docs.djangoproject.com/en/3.1/intro/tutorial03/)
+    * [django documentation](https://docs.djangoproject.com/en/3.1/topics/class-based-views/)
+        * also contains class-based views
 # Combining Backend Data with Frontend HTML-Visualisation:
 * **use Views:**
     * functions in views.py
