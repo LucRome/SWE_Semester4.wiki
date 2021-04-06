@@ -67,6 +67,16 @@
     * Info über Zustand der Aufgaben/Kurs (Vollständig kontrolliert, Abgaben noch austehend)
     * Profilbild/name
 
+### Kursbearbeiten
+
+* **An Backend**
+
+    * ID/Matrikelnummer von neuem Student und (Name oder ID des Kurs)
+
+* **An Frontend**
+
+    * 
+
 ### Kurs erstellen
 
 * **An Backend**
@@ -79,7 +89,7 @@
 
     * Profilbild/name
 
-### Taskübersicht
+### Klausurübersicht
 
 * **An Backend**
 
