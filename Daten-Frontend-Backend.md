@@ -132,29 +132,56 @@
 
 * **An Backend**
 
-    * Matrikelnummer von neuem Student und (Name oder ID des Kurs)
-    * Kursgruppe(19IN,DozentenName,Studentenname) (für Filter)
+    * Filtermöglichkeiten
+        * Name
+        * Dozent
+        * Kurs-Gruppen (=Tags)
+        * teilnehmende Studenten-Gruppen (=Tags)
 
 * **An Frontend**
 
-    * Name/Matrikelnummer der Miglieder
-    * Name Dozent
-    * Kurse (in Seiten also werdern immer nur z.B. 5 Kurse abgefragt, damit nicht alle Kurse geladen werden müssen)
+    * entsprechende Kurse als Antwort nach Filtern (nur max. 5 Kurse pro Seite)
+    * für Filtern
+        * Liste aller Kurse
+        * Liste aller Dozenten
+        * Liste aller Kurs-Gruppen-Tags
+        * Liste aller Studenten-Gruppen-Tags
 
 ### Userverwaltung (Katrin)
 
 * **An Backend**
 
-    * Kursgruppe(19IN), Name Dozenten, name Studenten (für Filter)
-    *
+    * Filtermöglichkeiten
+        * Vorname
+        * Nachname
+        * Matrikelnummer
+        * Kurs-Gruppen (=Tags)
+        * teilnehmende Studenten-Gruppen (=Tags)
+    * ausgewählter User + Aktion (neue Attribute/Tags, "Löschbefehl" von Tags oder User)
+
 * **An Frontend**
 
-    * Liste aller Studenten
-    * Liste aller Kurse
-    * Liste aller Studenten Gruppen
-    * Liste aller Dozenten
+    * für Filtern
+        * Liste aller Studenten
+        * Liste aller Dozenten
+        * Liste aller Kurs-Gruppen-Tags
+        * Liste aller Studenten-Gruppen-Tags
+    * entsprechende User als Antwort nach Filtern
+    * Antwort (Success?) nach Aktion
 
 ### Kurs bearbeiten (Katrin)
+
+* **Ausgangssituation: Kursübersicht**
+
+* **An Backend**
+
+    * angewählter Kurs + Aktion (löschen, User hinzufügen oder entfernen, Attribute/Tags ändern)
+
+* **An Frontend**
+
+    * für Aktionen (zusätzlich zu Daten aus "Kursübersicht")
+        * Liste aller teilnehmenden Studenten
+    * Antwort (Success?) nach Aktion
 
 ### Kurs anlegen (Luca)
 * **An Backend:**
