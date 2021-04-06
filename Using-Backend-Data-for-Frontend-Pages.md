@@ -39,5 +39,34 @@
             return render(request, 'polls/index.html', context)
         ```
         * context: mapps variables of template to python objects
+* *( more do's and dont's in the Tutorial)*
 
-* **do's and dont's in the Tutorial**
+* **Class based views:**
+    * Create a class that inherits from a generic view see: [django github](https://github.com/django/django/tree/main/django/views/generic)
+        * with functions for the needed http-methods (get, post, ...)
+        * need to return HttpResponse items
+        * Example:
+            ```
+            from django.http import HttpResponse
+            from django.views.generic import ListView
+            from books.models import Book
+
+            class BookListView(ListView):
+                model = Book
+
+                def head(self, *args, **kwargs):
+                    last_book = self.get_queryset().latest('publication_date')
+                    response = HttpResponse()
+                    # RFC 1123 date format
+                    response['Last-Modified'] = last_book.publication_date.strftime('%a, %d %b %Y %H:%M:%S GMT')
+                    return response
+            ```
+    * Add the class to the urlpatterns:
+        ```
+        from django.urls import path
+        from books.views import BookListView
+
+        urlpatterns = [
+            path('books/', BookListView.as_view()),
+        ]
+        ```
