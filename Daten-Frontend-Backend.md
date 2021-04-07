@@ -3,8 +3,9 @@
 
 ### Loginpage
 * **An Backend**
-
-    * E-Mail (String)
+    * ~E-Mail~ Username 
+***
+(String)
     * Passwort (String)
 
 * **An Frontend**
