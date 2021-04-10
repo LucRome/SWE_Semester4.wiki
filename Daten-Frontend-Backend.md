@@ -1,3 +1,5 @@
+* genauere Aufdröselung: [siehe "Datenanforederungen Frontend"](https://github.com/LucRome/SWE_Semester4/wiki/Datenanforderungen-Frontend)
+
 ### Datensicherheit:
 * über Views/User in Datenbank
 
