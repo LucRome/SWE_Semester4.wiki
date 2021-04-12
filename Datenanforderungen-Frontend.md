@@ -11,6 +11,7 @@
 ### Studenten pro Kurs (als IFrame bei Bedarf)
 * geg. zusätzl. Dozenten
 * Studenten pro Kurs 
+* (evtl. diese Studentenliste & Studentenliste aus Userverwaltung in einem IFrame umsetzen, mit den entsprechenden Filtern halt)
 ## Kurs anlegen
 * **V1**
     * *hinzufügen von Studenten und Dozenten über Texteingabe*
