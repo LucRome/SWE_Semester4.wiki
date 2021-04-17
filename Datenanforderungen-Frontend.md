@@ -58,6 +58,10 @@
 * Filter (get)
     * Name
     * Matr-Nr
+### Mitarbeiter und Admin Liste (als IFrame)
+* Admins + Mitarbeiter [1..20], [21..40], ... *Intervalle noch nicht fest*
+* Filter (get)
+    * Name
 
 ### Dozentenliste (als IFrame)
 * (wie Studentenliste)
